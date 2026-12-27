@@ -1,0 +1,33 @@
+{
+ "n": 5109,
+ "name": "Racing Games Curator",
+ "function": "racing games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ff9770",
+ "layout": "cabinet",
+ "port": 51090,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (races)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 88 q38-52 76-64 M22 102 q44-40 84-44\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M34 84 l10 6 M54 68 l10 6 M74 54 l10 5\" stroke=\"#ff9770\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"34\" r=\"9\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\"/></svg>"
+}
